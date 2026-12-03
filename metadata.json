@@ -1,0 +1,17 @@
+{
+  "name": "OmniTranslate Live",
+  "short_name": "OmniTranslate",
+  "description": "Real-time AI voice translator with auto-detection and recording.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#2563eb",
+  "requestFramePermissions": [
+    "microphone",
+    "display-capture"
+  ],
+  "offline_enabled": true,
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

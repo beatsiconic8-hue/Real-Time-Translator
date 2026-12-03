@@ -1,0 +1,18 @@
+
+{
+  "name": "OmniTranslate Live",
+  "short_name": "OmniTranslate",
+  "description": "Real-time AI voice translator.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3898/3898150.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
